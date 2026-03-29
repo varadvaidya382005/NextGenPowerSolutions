@@ -1,0 +1,10 @@
+node_modules/
+design1/node_modules/
+design2/node_modules/
+design3/node_modules/
+dist/
+design1/dist/
+design2/dist/
+design3/dist/
+.DS_Store
+*.local
