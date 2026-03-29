@@ -163,6 +163,16 @@ cp image.png design3/public/logo.png
 
 ---
 
+## Live Deployments
+
+| Design | URL |
+|--------|-----|
+| Design 1 — Black & Gold | https://design1-beta-weld.vercel.app |
+| Design 2 — Sky & Sunlight | https://design2-seven.vercel.app |
+| Design 3 — Aurora Glass | https://design3-sigma.vercel.app |
+
+---
+
 ## License
 
 © 2026 NextGen Power Solutions. All rights reserved.
